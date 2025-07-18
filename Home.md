@@ -63,13 +63,9 @@ YouTube Tutorials:
 1.	"Sorting Algorithms Explained" - Computerphile
 This video provides clear, detailed explanations of popular sorting algorithms with visualizations that make complex concepts easy to understand. 
 https://www.youtube.com/watch?v=pkkFqlG0Hds
-2.	"Sorting Algorithms Animation" - William Fiset
-This video provides clear, step-by-step animations of sorting algorithms like Quick Sort, Merge Sort, and Bubble Sort, which can help visualize the algorithms used in "The Sorting Machine." 
-https://www.youtube.com/watch?v=PkZNo7MFNFg
-3.	"Quick Sort Algorithm Visualization" - Algorithms Made Easy
-This video provides a step-by-step visualization of the Quick Sort algorithm, showing how it recursively sorts an array by partitioning and sorting elements. 
-[https://www.youtube.com/watch?v=Hoixgm4-P4M](https://www.youtube.com/watch?v=2YTlgqJHB8E&utm_source=chatgpt.com)
+
 Website Articles:
+
 1.	VisuAlgo
 A comprehensive platform that visualizes algorithms, including sorting algorithms, to help users understand their inner workings. It's an excellent tool for learning and teaching algorithms interactively. 
 [https://visualgo.net/en/sorting](https://www.freshcodeit.com/blog/how-to-create-task-management-app-mvp?utm_source=chatgpt.com)
