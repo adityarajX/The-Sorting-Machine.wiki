@@ -68,10 +68,7 @@ Website Articles:
 
 1.	VisuAlgo
 A comprehensive platform that visualizes algorithms, including sorting algorithms, to help users understand their inner workings. It's an excellent tool for learning and teaching algorithms interactively. 
-[https://visualgo.net/en/sorting](https://www.freshcodeit.com/blog/how-to-create-task-management-app-mvp?utm_source=chatgpt.com)
+[VisuAlgo](https://visualgo.net/en/sorting)
 2.	GeeksforGeeks - Sorting Algorithms
 This website provides detailed explanations, code implementations, and time complexity analysis for various sorting algorithms. It's a great reference for both theory and practical implementation. 
-[https://www.geeksforgeeks.org/sorting-algorithms/](https://configr.medium.com/building-a-real-time-task-management-application-a-step-by-step-guide-31096dd53916)
-3.	TopTal - Algorithm Visualizations
-Offers interactive visualizations and explanations for sorting algorithms. This resource helps users understand the performance and behavior of each algorithm. 
-[ https://www.toptal.com/developers/sorting-algorithms](https://www.techosquare.com/blog/tips-for-effective-project-management-app-development?utm_source=chatgpt.com)
+[Geeksforgeeks](https://www.geeksforgeeks.org/dsa/sorting-algorithms/)
